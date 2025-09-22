@@ -1,3 +1,11 @@
-Welcome to the CS552-2D-Game wiki!
+# 🎮 [Game Title Here]
 
-Title of our game and other info goes here
+## Development Team
+- Team Name: **Touhou Hollow Legends**
+- Members:
+  - Abhinav Krishniah
+  - Ashton Harris
+  - Marcus Leano
+
+---
+
