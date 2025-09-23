@@ -3,35 +3,52 @@
 ## Visual Assets
 
 ### Player Sprite
-**Name:** PlayerIdleWalk  
-**Description:** Main character sprite with idle and walk animations.  
+**Name:** Player  
+**Description:** Main character sprite, a frog.  
+**Type:** 2D Static Image  
+**Format:** PNG  
+**Comments:** N/A  
+
+---
+
+### River Tile  
+**Name:** RiverDirectionTile  
+**Description:** Shows the flow (direction) of the river tiles with a small animation.  
 **Type:** 2D Animated Sprite  
 **Format:** PNG (Sprite Sheet)  
 **Comments:** 4–6 frame animation loop.  
 
 ---
 
-### Enemy Sprite  
-**Name:** EnemyBasic  
-**Description:** Hostile NPC with idle and attack states.  
-**Type:** 2D Animated Sprite  
-**Format:** PNG (Sprite Sheet)  
-**Comments:** Simple, easily distinguishable from player.  
+### Obstacle Tile
+**Name:** ObstacleTile  
+**Description:** The walls that enclose and prohibit movement in the game.  
+**Type:** 2D Static Image  
+**Format:** PNG  
+**Comments:** N/A 
+
+---
+### Totem Pole Tile
+**Name:** TotemPoleTile  
+**Description:** A pole that the player can grapple around to change direction with.  
+**Type:** 2D Static Image  
+**Format:** PNG  
+**Comments:** N/A
 
 ---
 
-### Background Layers  
-**Name:** ForestBackground  
-**Description:** Parallax background (sky, midground trees, foreground shrubs).  
-**Type:** 2D Static Image  
-**Format:** PNG  
-**Comments:** Designed for seamless horizontal scrolling.  
+### Whirlpool Tile  
+**Name:** WhirlpoolTile   
+**Description:** A 4x4 whirlpool tile that acts as a teleporter to another whirlpool tile.  
+**Type:** 2D Animated Sprite  
+**Format:** PNG (Sprite Sheet)  
+**Comments:** 4–6 frame animation loop.  
 
 ---
 
 ### Collectible Item  
-**Name:** GemCollectible  
-**Description:** Small glowing collectible object.  
+**Name:** FlyCollectible  
+**Description:** Small glowing collectible object meant to mimic a firefly.  
 **Type:** 2D Static Image  
 **Format:** PNG  
 **Comments:** Should stand out against the background.  
@@ -39,11 +56,11 @@
 ---
 
 ### UI Elements  
-**Name:** HealthBarIcons  
-**Description:** Heart icons + button assets for menus.  
+**Name:** SideBarIcons  
+**Description:** Heart icons + timer + button assets for menus.  
 **Type:** 2D Static Image  
 **Format:** PNG  
-**Comments:** Flat and minimal style.  
+**Comments:** Flat and minimal style off to the side of the playable game window.
 
 ---
 
@@ -67,15 +84,6 @@
 
 ---
 
-### Enemy Defeat SFX  
-**Name:** EnemyDeathSFX  
-**Description:** Plays when an enemy is defeated.  
-**Type:** SFX  
-**Format:** WAV, 48.0 kHz, 24-bit  
-**Comments:** Short burst, crunchy effect.  
-
----
-
 ### Collect Item SFX  
 **Name:** CollectGemSFX  
 **Description:** Plays when a gem/coin is collected.  
@@ -85,20 +93,39 @@
 
 ---
 
+### Player Movement SFX  
+**Name:** PlayerMovementSFX  
+**Description:** Plays when the player is moving in the river.  
+**Type:** SFX  
+**Format:** WAV, 48.0 kHz, 24-bit  
+**Comments:** A breeze-like sound that incites movement.  
+
+---
+
+### Player Grapple SFX  
+**Name:** PlayerGrappleSFX  
+**Description:** Plays when the player grapples onto a totem pole.  
+**Type:** SFX  
+**Format:** WAV, 48.0 kHz, 24-bit  
+**Comments:** A sharp whip sound.  
+
+---
+
 ### Player Damage SFX  
 **Name:** PlayerHitSFX  
-**Description:** Plays when player takes damage.  
+**Description:** Plays when the player takes damage from hitting an obstacle tile.  
 **Type:** SFX  
 **Format:** WAV, 48.0 kHz, 24-bit  
 **Comments:** Sharp sound to indicate pain/hit.  
 
 ---
 
-### Jump SFX  
-**Name:** JumpSFX  
-**Description:** Plays when the player jumps.  
+### Player Win SFX  
+**Name:** PlayerWinSFX  
+**Description:** Plays when the player wins a level.  
 **Type:** SFX  
 **Format:** WAV, 48.0 kHz, 24-bit  
-**Comments:** Subtle bounce-like sound.  
+**Comments:** Happy and uplifting sound.  
 
 ---
+
