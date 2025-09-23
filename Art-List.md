@@ -1,5 +1,3 @@
-# 🎨 Art & Audio Assets
-
 ## Visual Assets
 
 ### Player Sprite
