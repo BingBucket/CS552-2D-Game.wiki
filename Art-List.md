@@ -30,8 +30,13 @@
 
 ### Obstacle Tile
 **Name:** ObstacleTile  
-**Description:** The walls that enclose and prohibit movement in the game.  
+**Description:** The walls that enclose and prohibit movement in the game. Signified by a rock.
 **Type:** 2D Static Image  
+
+![Rock_obs](https://github.com/user-attachments/assets/9f1b8dae-c6f4-4e5d-be0d-e401b74c45e5)
+
+
+
 **Format:** PNG  
 **Comments:** N/A 
 
