@@ -19,7 +19,7 @@
 **Description:** Shows the flow (direction) of the river tiles with a small animation.  
 **Type:** 2D Animated Sprite  
 
-![river_flow](https://github.com/user-attachments/assets/e3c86cc6-b5a4-4eef-9f6c-7fced0c035b0)
+<img width="256" height="256" alt="river_flow" src="https://github.com/user-attachments/assets/e3c86cc6-b5a4-4eef-9f6c-7fced0c035b0" />
 
 
 
