@@ -30,7 +30,7 @@
 
 ### Obstacle Tile
 **Name:** ObstacleTile  
-**Description:** The walls that enclose and prohibit movement in the game, denoted by a rock.
+**Description:** The walls that enclose and prohibit movement in the game, denoted by a rock.  
 **Type:** 2D Static Image  
 
 
