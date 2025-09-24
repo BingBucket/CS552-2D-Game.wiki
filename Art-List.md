@@ -7,7 +7,7 @@
 **Format:** PNG
 
 
-<img width="128" height="128" alt="frog_idle" src="https://github.com/user-attachments/assets/edd974f5-8177-487a-b426-6643c74f3f09" />
+<img width="256" height="256" alt="frog_idle" src="https://github.com/user-attachments/assets/edd974f5-8177-487a-b426-6643c74f3f09" />
 
 
 **Comments:** N/A  
@@ -47,7 +47,7 @@
 **Type:** 2D Static Image  
 
 
-<img width="32" height="32" alt="cattail_obs" src="https://github.com/user-attachments/assets/86f23bc0-e49d-444a-a466-d0ad354008d5" />
+<img width="256" height="256" alt="cattail_obs" src="https://github.com/user-attachments/assets/86f23bc0-e49d-444a-a466-d0ad354008d5" />
 
 
 **Format:** PNG  
@@ -75,7 +75,7 @@
 **Description:** Small glowing collectible object meant to mimic a firefly.  
 **Type:** 2D Static Image  
 
-<img width="32" height="32" alt="collectible_bug" src="https://github.com/user-attachments/assets/7abac242-ddd8-45da-a346-5ab72a9dce75" />
+<img width="256" height="256" alt="collectible_bug" src="https://github.com/user-attachments/assets/7abac242-ddd8-45da-a346-5ab72a9dce75" />
 
 
 
