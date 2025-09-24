@@ -7,7 +7,7 @@
 **Format:** PNG
 
 
-<img width="64" height="64" alt="frog_idle" src="https://github.com/user-attachments/assets/edd974f5-8177-487a-b426-6643c74f3f09" />
+<img width="128" height="128" alt="frog_idle" src="https://github.com/user-attachments/assets/edd974f5-8177-487a-b426-6643c74f3f09" />
 
 
 **Comments:** N/A  
