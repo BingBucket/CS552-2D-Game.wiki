@@ -41,10 +41,15 @@
 **Comments:** N/A 
 
 ---
-### Totem Pole Tile
-**Name:** TotemPoleTile  
-**Description:** A pole that the player can grapple around to change direction with.  
+### Cattail Tile
+**Name:** Cattail Tile
+**Description:** A cattail that the player can grapple around to change direction with.  
 **Type:** 2D Static Image  
+
+
+<img width="32" height="32" alt="cattail_obs" src="https://github.com/user-attachments/assets/86f23bc0-e49d-444a-a466-d0ad354008d5" />
+
+
 **Format:** PNG  
 **Comments:** N/A
 
