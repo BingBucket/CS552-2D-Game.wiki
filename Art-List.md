@@ -10,7 +10,7 @@
 <img width="256" height="256" alt="frog_idle" src="https://github.com/user-attachments/assets/edd974f5-8177-487a-b426-6643c74f3f09" />
 
 
-**Comments:** N/A  
+**Comments:** Will have an alternate sprite with its tongue sticking out to signify to the player that it is moving/swinging around.
 
 ---
 
@@ -24,14 +24,14 @@
 
 
 **Format:** PNG (Sprite Sheet)  
-**Comments:** 4–6 frame animation loop.  
+**Comments:** 8-10 frame animation loop. The direction of the flow is denoted by how the ripples in the animation flow (in the above image, the river tile is flowing to the left). 
 
 ---
 
 ### Obstacle Tile
 **Name:** ObstacleTile  
 **Description:** The walls that enclose and prohibit movement in the game, denoted by a rock.  
-**Type:** 2D Static Image  
+**Type:** 2D Animated Sprite
 
 
 
@@ -39,8 +39,8 @@
 
 
 
-**Format:** PNG  
-**Comments:** N/A 
+**Format:** PNG (Sprite Sheet)  
+**Comments:** Slight 5 frame animation loop of the water rippling to give the sprite a sense of animation.
 
 ---
 ### Cattail Tile
@@ -67,7 +67,7 @@
 
 
 **Format:** PNG (Sprite Sheet)  
-**Comments:** 4–6 frame animation loop.  
+**Comments:** 13 frame animation loop.  
 
 ---
 
@@ -81,7 +81,7 @@
 
 
 **Format:** PNG  
-**Comments:** Should stand out against the background.  
+**Comments:** Largely different color scheme from the other sprites so that it stands out against the background.
 
 ---
 
