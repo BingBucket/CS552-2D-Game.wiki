@@ -3,8 +3,9 @@
 ### Player Sprite
 **Name:** Player  
 **Description:** Main character sprite, a frog.  
-**Type:** 2D Static Image  
-**Format:** PNG  
+**Type:** 2D Static Image
+**Format:** PNG
+<img width="64" height="64" alt="frog_idle" src="https://github.com/user-attachments/assets/edd974f5-8177-487a-b426-6643c74f3f09" />
 **Comments:** N/A  
 
 ---
