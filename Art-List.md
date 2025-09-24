@@ -33,8 +33,7 @@
 **Description:** The walls that enclose and prohibit movement in the game. Signified by a rock.
 **Type:** 2D Static Image  
 
-![Rock_obs](https://github.com/user-attachments/assets/9f1b8dae-c6f4-4e5d-be0d-e401b74c45e5)
-
+<img width="256" height="256" alt="rock_obs" src="https://github.com/user-attachments/assets/9f1b8dae-c6f4-4e5d-be0d-e401b74c45e5" />
 
 
 **Format:** PNG  
@@ -61,8 +60,7 @@
 **Type:** 2D Animated Sprite  
 
 
-
-![river_whirlpool](https://github.com/user-attachments/assets/2449b6b8-fde3-4f5c-8dc5-4d09bc12cd28)
+<img width="256" height="256" alt="river_whirlpool" src="https://github.com/user-attachments/assets/2449b6b8-fde3-4f5c-8dc5-4d09bc12cd28" />
 
 
 **Format:** PNG (Sprite Sheet)  
