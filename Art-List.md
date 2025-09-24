@@ -59,6 +59,12 @@
 **Name:** WhirlpoolTile   
 **Description:** A 4x4 whirlpool tile that acts as a teleporter to another whirlpool tile.  
 **Type:** 2D Animated Sprite  
+
+
+
+![river_whirlpool](https://github.com/user-attachments/assets/2449b6b8-fde3-4f5c-8dc5-4d09bc12cd28)
+
+
 **Format:** PNG (Sprite Sheet)  
 **Comments:** 4–6 frame animation loop.  
 
@@ -68,6 +74,11 @@
 **Name:** FlyCollectible  
 **Description:** Small glowing collectible object meant to mimic a firefly.  
 **Type:** 2D Static Image  
+
+<img width="32" height="32" alt="collectible_bug" src="https://github.com/user-attachments/assets/7abac242-ddd8-45da-a346-5ab72a9dce75" />
+
+
+
 **Format:** PNG  
 **Comments:** Should stand out against the background.  
 
