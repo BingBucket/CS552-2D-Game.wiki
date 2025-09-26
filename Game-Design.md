@@ -9,30 +9,37 @@
 
 ## Overall Game Concepts
 - **Formal Elements**:
-  - Players: Single player
-  - Objectives: The goal is to navigate each stage's board, with or against the current and reach the goal tile on the other side.
-  - Rules: Every water tile will have a direction it carries the player in at a constant speed. The player can grapple a cattail object to swing around and access areas without following the current. Some levels may contain a pair of whirlpool tiles that will teleport the player between the two upon contact.
-  - Resources: [Health, currency, items, etc.]
-  - Conflict: [What stands in the player’s way?]
-  - Boundaries: [Game world constraints]
-  - Outcome: [How does a play session end?]
+  - **Players:** Single player
+  - **Objectives:** The goal is to navigate each stage's board, with or against the current, and reach the goal tile on the other side.
+  - **Rules:** Every water tile will have a direction it carries the player in at a constant speed. The player can grapple a cattail object to swing around and access areas without following the current. Some levels may contain a pair of whirlpool tiles that will teleport the player between the two upon contact.
+  - **Resources:** The frog, Aro, begins each level with 3 lives (hearts). The player can also collect fireflies scattered through levels.
+  - **Conflict:** The player must overcome environmental hazards, mainly rock tiles that block movement, rushing currents that force movement, and a time limit that pressures players to solve the puzzle quickly. Hitting an obstacle causes Aro to lose a heart and restart the level.
+  - **Boundaries:** Levels are confined to grid-based puzzle layouts defined by river tiles, rocks, whirlpools, and cattails. The player can only move Aro in four cardinal directions, with no diagonal movement.
+  - **Outcome:** A play session ends when either the goal tile is reached (success), the timer runs out (failure), or Aro loses all hearts (failure).
 
 - **Dramatic Elements**:
-  - Challenge: [Main challenges the player faces]
-  - Premise: [The backstory/world setup]
-  - Character: [Player character(s) summary]
-  - Story: [Brief narrative arc or progression]
-  - Theme: [Underlying ideas/motifs]
+  - **Challenge:** The player must combine timing-based movement (keeping up with the current and swinging at the right time) with puzzle-solving (finding the correct path through each stage).
+  - **Premise:** The frog Aro journeys down the river to find the source of the pollution threatening his garden.
+  - **Character:** Aro is represented as a simple 2D sprite frog.
+  - **Story:** Each stage represents a deeper section of the river. As Aro progresses, the currents grow faster and the puzzles more complex, leading him closer to discovering the pollution’s origin.
+  - **Theme:** The theme is not heavily narrative-driven, but the backdrop of environmental pollution provides context for Aro’s quest.
 
 ---
 
 ## Game Genre and Related Games
-- **Genre**: [Example: 2D Platformer, Puzzle Adventure, Action RPG, etc.]
+- **Genre**: Puzzle Adventure / Action Puzzle with timing-based movement.
 - **Inspirations / Related Games**:
-  - Game A: [How it relates]
-  - Game B: [How it relates]
+  - Frogger – classic timing-based movement and hazard avoidance.
 
-![Related Game Example](link-to-image.png)
+<div align="center">
+  <img src="https://happyhopper.org/images/frogger-game-card.png" alt="Frogger" width="400"/>
+</div>
+
+   - Chip’s Challenge – tile-based puzzles with obstacles and movement restrictions.
+
+<div align="center">
+  <img src="https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/06/chip-s-challenge-is-free-on-steam.jpg" alt="Chip’s Challenge" width="400"/>
+</div>
 
 ---
 
