@@ -1,9 +1,9 @@
 # 📝 Game Design Document
 
 ## Overview
-- **Game Concept Summary**: [Brief abstract of your game — the hook, fantasy, or purpose]
-- **Theme / Mood**: [Describe the atmosphere — fun, dark, casual, etc.]
-- **Target Audience**: [Who will play this game? Age, gaming experience, etc.]
+- **Game Concept Summary**: When word pollution downstream reaches the garden, one brave frog must journey down the river to investigate whilst navigating its labyrinth-like branches.
+- **Theme / Mood**: The game will be casual and focus on solving the puzzles of the river's terrain while testing your timing as the player keeps up with the water's current.
+- **Target Audience**: It's a light-hearted puzzle game. It won't require prerequisite knowledge of the narrative or experience with this style of game. It's quick to pick up for newcomers but also something more experienced players might enjoy as they try to pass obstacles faster or more efficiently.
 
 ---
 
