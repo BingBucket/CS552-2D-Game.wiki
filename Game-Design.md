@@ -9,9 +9,9 @@
 
 ## Overall Game Concepts
 - **Formal Elements**:
-  - Players: [Single / Multiplayer?]
-  - Objectives: [What goals exist?]
-  - Rules: [Core rules that govern gameplay]
+  - Players: Single player
+  - Objectives: The goal is to navigate each stage's board, with or against the current and reach the goal tile on the other side.
+  - Rules: Every water tile will have a direction it carries the player in at a constant speed. The player can grapple a cattail object to swing around and access areas without following the current. Some levels may contain a pair of whirlpool tiles that will teleport the player between the two upon contact.
   - Resources: [Health, currency, items, etc.]
   - Conflict: [What stands in the player’s way?]
   - Boundaries: [Game world constraints]
