@@ -44,24 +44,42 @@
 ---
 
 ## Gameplay Features and Mechanics
-- **Core Gameplay Loop**:
-  1. [Action the player repeats]
-  2. [Reward/Feedback loop]
-  3. [Progression system]
 
 - **Interactions & Rules**:
-  - Player Actions: [Move, jump, attack, solve puzzles]
-  - Limitations: [Movement limits, resource constraints]
+  - **Player Actions**:  
+    - **Directional Input**: The player can press directional keys to rotate Aro (the frog) so that he faces up, down, left, or right. This does not move the frog but changes the orientation for other actions.  
+    - **Tongue Grapple**: By pressing a designated button, Aro extends his tongue. If it latches onto a cattail tile, Aro becomes anchored. Pressing the button again releases him, propelling him in the direction he is currently facing, using that vector to launch into the river’s current.  
+  - **Limitations**:  
+    - **Time Limit**: Each level begins with a countdown timer. If it reaches zero before Aro reaches the goal, the player fails the level.  
+    - **Lives (Hearts)**: Aro starts with three hearts. Colliding with an obstacle (e.g., rock tile) costs one heart and resets the level from the start. Losing all hearts results in failure.  
+    - **Forced Movement**: Once in the water, Aro is carried by current tiles in their fixed direction at a constant speed, limiting precise control.  
+    - **Environmental Boundaries**: Rock tiles and the edges of the map confine the player’s movement to the designed puzzle layout.  
 
 - **Objectives, Conflict & Outcome**:
-  - Winning Condition: [How the player wins]
-  - Losing Condition: [How the player loses]
+  - **Winning Conditions**:  
+    - Reach the **goal tile** to complete the level.  
+    - Collect as many **fireflies** as possible while navigating the stage.  
+    - At the end of the five-level sequence, the player must have collected a minimum number of fireflies (e.g., **X total fireflies**) to fully succeed.  
+  - **Losing Conditions**:  
+    - Running out of **time** before reaching the goal tile.  
+    - Losing all **hearts** by colliding with obstacles.  
+    - Finishing all levels without the required total number of fireflies.  
 
 - **Menus & Interfaces**:
-  - Main Menu: [Describe + image]
-  - HUD: [Describe + image]
-  - Pause Menu: [Describe + image]
+  - **Main Menu**:  
+    - A simple title screen with the game logo and three buttons: **Play**, **Settings**, and **Quit**.  
+    - The Settings menu will allow players to adjust audio levels and toggle fullscreen/windowed mode.  
+    - The interface will be minimal, styled with the same natural/river aesthetic as the game world.  
+  - **In-Game HUD**:  
+    - The main play area is a **16x16 tile square grid** where Aro navigates the river.  
+    - To the right of this grid, the HUD displays essential information:  
+      - **Timer** (remaining time for the level)  
+      - **Hearts** (remaining lives)  
+      - **Firefly Counter** (fireflies collected)  
+      - **Current Level** (e.g., Level 1/5)  
+  - **Pause Menu**:  
+    - Accessible during gameplay.  
+    - Options include: **Resume**, **Restart Level**, **Settings**, and **Quit to Main Menu**.  
 
 ![Menu Example](link-to-interface-image.png)
 
----
