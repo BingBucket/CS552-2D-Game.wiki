@@ -296,7 +296,7 @@ No (custom script).
 **Comments**  
 Core mechanic unique to Aro.  
 
-<img width="3000" height="660" alt="tongue flowchart" src="https://github.com/user-attachments/assets/6c38cb36-face-4185-8232-75928e88f03f" />
+<img width="3000" height="550" alt="tongue flowchart" src="https://github.com/user-attachments/assets/6c38cb36-face-4185-8232-75928e88f03f" />
 
 
 ---
