@@ -277,6 +277,8 @@ No (custom script).
 **Comments**  
 Ensures the player always has control over Aro’s facing direction.  
 
+![PlayerController Flowchart](https://i.gyazo.com/c3dca94085411a8469da44a486cc4c43.png)
+
 ---
 
 **GrappleTongue**  
@@ -293,6 +295,9 @@ No (custom script).
 
 **Comments**  
 Core mechanic unique to Aro.  
+
+<img width="3000" height="660" alt="tongue flowchart" src="https://github.com/user-attachments/assets/6c38cb36-face-4185-8232-75928e88f03f" />
+
 
 ---
 
