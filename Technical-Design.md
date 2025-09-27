@@ -2,13 +2,13 @@
 
 ## Game Engine, Platform, Other Software
 - **Engine**: Godot
-- **Platform**: PC (Windows 10)
-- **Other Tools**: [Photoshop, Blender, Audacity, etc.]
+- **Platform**: PC (Windows 10+)
+- **Other Tools**: Audacity, 
 
 ---
 
 ## Scene State Diagram
-![Scene State Diagram](link-to-scene-diagram.png)
+![Scene State Diagram](https://i.gyazo.com/c5d509fb73fd851534612c31060515eb.png)
 
 ---
 
