@@ -3,7 +3,7 @@
 ### Player Sprite
 **Name:** Player  
 **Description:** Main character sprite, a frog named Aro.  
-**Type:** 2D Static Image
+**Type:** 2D Static Image  
 **Format:** PNG  
 **Comments:** Will have an alternate sprite with its tongue sticking out to signify to the player that it is moving/swinging around.
 
@@ -36,7 +36,7 @@
 
 ---
 ### Cattail Tile
-**Name:** Cattail Tile
+**Name:** Cattail Tile  
 **Description:** A cattail that the player can grapple around to change direction with.  
 **Type:** 2D Static Image  
 **Format:** PNG  
@@ -56,6 +56,16 @@
 
 
 <img width="256" height="256" alt="river_whirlpool" src="https://github.com/user-attachments/assets/2449b6b8-fde3-4f5c-8dc5-4d09bc12cd28" />
+
+---
+
+### Goal Tile 
+**Name:** Goal Tile  
+**Description:** The tile that represents the level’s exit. The player must reach this tile to complete the stage.  
+**Type:** 2D Static Image  
+**Format:** PNG  
+**Comments:** Marks the end of a level.  
+
 
 ---
 
