@@ -1,4 +1,4 @@
-# 🎮 [Game Title Here]
+# AroQuest
 
 ## Development Team
 - Team Name: **Touhou Hollow Legends**
