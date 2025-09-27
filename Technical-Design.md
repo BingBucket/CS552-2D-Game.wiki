@@ -316,6 +316,8 @@ No (custom script).
 **Comments**  
 Controls survival conditions across all levels.  
 
+![HealthSystem Component](https://i.gyazo.com/82818a55d337048f9b67edfd51ab941b.png)
+
 ---
 
 **WaterCurrent**  
