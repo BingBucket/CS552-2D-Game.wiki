@@ -70,6 +70,10 @@
     - A simple title screen with the game logo and three buttons: **Play**, **Settings**, and **Quit**.  
     - The Settings menu will allow players to adjust audio levels and toggle fullscreen/windowed mode.  
     - The interface will be minimal, styled with the same natural/river aesthetic as the game world.  
+<div align="center">
+  <img width="755" height="463" alt="main_menu" src="https://github.com/user-attachments/assets/1a91da58-fd97-4ffc-b4aa-4076b7030c19" />
+</div>
+
   - **In-Game HUD**:  
     - The main play area is a **16x16 tile square grid** where Aro navigates the river.  
     - To the right of this grid, the HUD displays essential information:  
@@ -77,12 +81,13 @@
       - **Hearts** (remaining lives)  
       - **Firefly Counter** (fireflies collected)  
       - **Current Level** (e.g., Level 1/5)  
+<div align="center">
+  <img width="775" height="463" alt="ingame_hud" src="https://github.com/user-attachments/assets/b9f8a1c0-754d-4dbe-bfcb-00217e828940" />
+</div>
+
   - **Pause Menu**:  
     - Accessible during gameplay.  
     - Options include: **Resume**, **Restart Level**, **Settings**, and **Quit to Main Menu**.  
 <div align="center">
-  <img src="https://1drv.ms/i/c/acd2d0a3c2515c68/EV8g9a2ZXgVDmwbcVBuPp6oBEK-jf7Uytm9gxtisCL5RYQ?e=a21SUe" alt="Pause" width="400"/>
+  <img width="775" height="463" alt="pause_menu" src="https://github.com/user-attachments/assets/dda23b38-8bc0-4ebc-9d8b-6fed4c598037" />
 </div>
-
-![Menu Example](link-to-interface-image.png)
-
