@@ -13,7 +13,7 @@
 ---
 
 ## Game Object / Component Diagrams
-<img width="2500" height="700" alt="GO_Flowchart" src="https://github.com/user-attachments/assets/45f44fb3-cca1-46a8-9cc3-cfb2e979f485" />
+<img width="2500" height="600" alt="GO_Flowchart" src="https://github.com/user-attachments/assets/45f44fb3-cca1-46a8-9cc3-cfb2e979f485" />
 
 
 ---
