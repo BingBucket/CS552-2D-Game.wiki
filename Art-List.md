@@ -65,6 +65,7 @@
 **Type:** 2D Static Image  
 **Format:** PNG  
 **Comments:** Marks the end of a level.  
+
 <img width="256" height="256" alt="river_lilypad" src="https://github.com/user-attachments/assets/851211e9-d3d1-4478-92bc-1afda3f56f8b" />
 
 
@@ -83,10 +84,12 @@
 
 ### UI Elements  
 **Name:** SideBarIcons  
-**Description:** Heart icons + timer + button assets for menus.  
+**Description:** Timer, Hearts, Fireflies, Level.  
 **Type:** 2D Static Image  
 **Format:** PNG  
-**Comments:** Flat and minimal style off to the side of the playable game window.
+**Comments:** Flat and minimal style off to the side of the playable game window.  
+
+![UI](https://i.gyazo.com/93cb8ba7e68a7f6d712efc7559b114bb.png)
 
 ---
 
