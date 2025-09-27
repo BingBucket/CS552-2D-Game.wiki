@@ -80,6 +80,9 @@
   - **Pause Menu**:  
     - Accessible during gameplay.  
     - Options include: **Resume**, **Restart Level**, **Settings**, and **Quit to Main Menu**.  
+<div align="center">
+  <img src="https://1drv.ms/i/c/acd2d0a3c2515c68/EV8g9a2ZXgVDmwbcVBuPp6oBEK-jf7Uytm9gxtisCL5RYQ?e=a21SUe" alt="Pause" width="400"/>
+</div>
 
 ![Menu Example](link-to-interface-image.png)
 
