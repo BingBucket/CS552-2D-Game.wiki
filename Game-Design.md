@@ -65,6 +65,8 @@
     - Losing all **hearts** by colliding with obstacles.  
     - Finishing all levels without the required total number of fireflies.  
 
+
+***
 - **Menus & Interfaces**:
   - **Main Menu**:  
     - A simple title screen with the game logo and three buttons: **Play**, **Settings**, and **Quit**.  
@@ -73,6 +75,9 @@
 <div align="center">
   <img width="755" height="463" alt="main_menu" src="https://github.com/user-attachments/assets/1a91da58-fd97-4ffc-b4aa-4076b7030c19" />
 </div>
+
+
+***
 
   - **In-Game HUD**:  
     - The main play area is a **16x16 tile square grid** where Aro navigates the river.  
@@ -84,6 +89,9 @@
 <div align="center">
   <img width="775" height="463" alt="ingame_hud" src="https://github.com/user-attachments/assets/b9f8a1c0-754d-4dbe-bfcb-00217e828940" />
 </div>
+
+
+***
 
   - **Pause Menu**:  
     - Accessible during gameplay.  
