@@ -61,7 +61,7 @@
 
 ### Goal Tile 
 **Name:** Goal Tile  
-**Description:** The tile that represents the level’s exit. The player must reach this tile to complete the stage.  
+**Description:** The tile that represents the level’s exit in the form of a lilypad. The player must reach this tile to complete the stage.  
 **Type:** 2D Static Image  
 **Format:** PNG  
 **Comments:** Marks the end of a level.  
