@@ -17,7 +17,7 @@
 **Description:** Shows the flow (direction) of the river tiles with a small animation.  
 **Type:** 2D Animated Sprite  
 **Format:** PNG (Sprite Sheet)  
-**Comments:** 8-10 frame animation loop. The direction of the flow is denoted by how the ripples in the animation flow (in the above image, the river tile is flowing to the left). 
+**Comments:** 8-10 frame animation loop. The direction of the flow is denoted by how the ripples in the animation flow (in the image below, the river tile is flowing to the left). 
 
 
 <img width="256" height="256" alt="river_flow" src="https://github.com/user-attachments/assets/e3c86cc6-b5a4-4eef-9f6c-7fced0c035b0" />
