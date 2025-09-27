@@ -65,6 +65,7 @@
 **Type:** 2D Static Image  
 **Format:** PNG  
 **Comments:** Marks the end of a level.  
+<img width="256" height="256" alt="river_lilypad" src="https://github.com/user-attachments/assets/851211e9-d3d1-4478-92bc-1afda3f56f8b" />
 
 
 ---
