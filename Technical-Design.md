@@ -3,7 +3,7 @@
 ## Game Engine, Platform, Other Software
 - **Engine**: Godot
 - **Platform**: PC (Windows 10+)
-- **Other Software**: Audacity, Krita, libresprite 
+- **Other Software**: Audacity, BeepBox, Krita, libresprite 
 
 ---
 
